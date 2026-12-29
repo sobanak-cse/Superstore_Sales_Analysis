@@ -45,3 +45,12 @@ This project focuses on analyzing Superstore sales data and predicting future sa
 ## Project Outcome
 This project helps understand sales trends, analyze product category performance, and explore future sales prediction using Machine Learning.
 
+## 9. Project Outputs
+
+### Category-wise Sales Analysis
+
+![Category Sales](category_sales.png)
+
+### Future Sales Prediction
+
+![Future Sales Prediction](future_sales_prediction.png)
